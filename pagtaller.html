@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        taiere
+    </title>
+    <link rel="stylesheet" href="./pagina.css">
+    <!-- aca relaciono el archivo de css con el html, para que los cambios en css se apliquen en la pagina -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"> <!-- esto son links para la fuente de la letra en la pagina -->
+    <link rel="stylesheet" href="./pagredes.html">
+    <link rel="stylesheet" href="./pagweb1.html">
+    <!-- aca relaciono otros 2 archivos que corresponden a las 2 paginas propias de cada taller para que pueda accedar a ellas mediante la pagina del index -->
+</head>
+
+<body>
+    <header>
+        <!-- dentro del header pongo la informacion de introduccion, como el logo del colegio, el nombre de la pagina y un nav para entrar a las paginas de cada taller -->
+        <section class="sec1"> <!-- abro una section que contiene el titulo y el logo -->
+            <img src="./assets/cet30logo.png">
+            <h1>TALLERES 4TO AÑO C.E.T. 30</h1> <!-- h1 porque es el titulo principal -->
+            <img src="./assets/cet30logo.png">
+        </section>
+        <nav> <!-- en este nav van las paginas de los talleres -->
+            <ul class="talleres"> <!-- lo pongo dentro de un ul porque es una lista desordenada -->
+                <li><a href="./pagweb1.html" class="tt">WEB I</a></li>
+                <li><a href="./pagredes.html" class="tt">REDES</a></li>
+                <!-- li ya que son elementos de la lista y a para poner los enlaces de cada pagina -->
+            </ul>
+        </nav>
+    </header>
+    <main class="main-index"> <!-- dentro del main pongo la informacion mas importante de la pagina -->
+        <section class="texto">
+            <!-- divido mi main en 2 secciones, una que contiene un texto informativo sobre la importantacia de los talleres, y otra que contiene una galeria de imagenes -->
+            <h2>¿POR QUÉ SON IMPORTANTES LOS TALLERES DE PROGRAMACION?</h2> <!-- h2 ya que es un subtitulo -->
+            <p>Los talleres de programación son una herramienta fundamental para preparar a los
+                estudiantes frente a los desafíos del mundo actual, donde la tecnología y la informática ocupan un papel
+                central. A través de estos espacios, los alumnos no solo aprenden a escribir código, sino que
+                desarrollan el pensamiento lógico, la creatividad y la capacidad para resolver problemas de manera
+                eficiente.</p>
+
+            <p>Estos talleres permiten que los estudiantes aprendan haciendo, aplicando los conocimientos teóricos en
+                proyectos prácticos como la creación de programas, páginas web o aplicaciones. De esta forma, adquieren
+                habilidades técnicas concretas que les brindan mayores oportunidades en el ámbito laboral y los preparan
+                para continuar su formación en carreras relacionadas con la informática y la ingeniería.</p>
+
+            <p>Además, los talleres de programación fomentan el trabajo en equipo, la comunicación y la colaboración,
+                ya que muchos proyectos requieren el aporte de varios compañeros para llegar a una solución efectiva.
+                También promueven valores como la perseverancia y la atención al detalle, cualidades esenciales en el
+                desarrollo de software.</p>
+
+            <p>En conclusión, los talleres de programación son esenciales porque conectan la
+                teoría con la práctica, fortalecen las competencias digitales de los estudiantes y los preparan para un
+                futuro profesional en el que la tecnología seguirá siendo un pilar del progreso y la innovación.</p>
+            <!-- al ser el texto muy largo, lo divido en varios parrafos -->
+        </section>
+        <section>
+            <div class="imagenes"> <!-- agrupo la imagenes dentro de un contenedor div -->
+                <img src="./assets/0d8b5723-098d-48a7-9380-f52678b1b2e8.jpg" class="imagen">
+                <img src="./assets/1b6d165b-5965-4a5d-aafb-2e0393974f87.jpg" class="imagen">
+                <img src="./assets/21a4944f-bcc6-4956-aff4-e66926814240.jpg" class="imagen">
+                <img src="./assets/6f128222-3a99-4e86-9b06-067700f02720.jpg" class="imagen">
+            </div>
+        </section>
+    </main>
+    <footer> <!-- en el footer pongo la informacion final -->
+        <section class="footer1"> <!-- divido el footer en 3 sections -->
+            <h3>Contactanos</h3>
+            <form> <!-- en esta section se encuentra un formulario para contactarse con el sitio -->
+                <input type="email" placeholder="Ingrese su email" class="mail">
+                <!-- este input email es una barra para introducir tu email en el formulario -->
+                <input type="submit" value="CONTACTAR" class="contacto">
+                <!-- este input submit sirve como un boton para enviar el formulario -->
+            </form>
+            <div> <!-- en este div guardo las redes del sitio web -->
+                <a href="https://www.facebook.com/?locale=es_LA"><img src="./assets/facebook.png" class="redes"></a>
+                <a href="https://www.instagram.com/"><img src="./assets/logotipo-de-instagram.png" class="redes"></a>
+            </div>
+        </section>
+        <section> <!-- en esta section pongo mas informacion para contactarse con el colegio -->
+            <p>Llamar: <strong>0299 478-3676</strong></p>
+            <p>Dias y horarios: <strong>lunes a Viernes 08:00 a 19:30</strong></p>
+        </section>
+        <section class="footer3"> <!-- en esta ultima section pongo un mapa de maps de como llegar al colegio -->
+            <div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3103.74345285334!2d-67.9882264232437!3d-38.929840898646425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x960a30ef2ee4b6b3%3A0xf60599626c221a60!2sCentro%20Educativo%20Tecnica%20N%C2%BA%2030!5e0!3m2!1ses-419!2sar!4v1762969594528!5m2!1ses-419!2sar"
+                    width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

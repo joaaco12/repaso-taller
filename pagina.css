@@ -1,0 +1,160 @@
+body {
+    font-family: "Roboto", sans-serif;
+    /* con esto aplico la fuente de letra al body (basicamente a toda la pagina */
+    padding: 0;
+    /* el padding es el espacio que hay entre el contenido y el borde del elemento, se lo bajo a 0 ya que el body suele venir con un padding ya determinado */
+    margin: 0;
+    /* margin es el espacio entre un elemento y otros elementos a su al rededor, se lo bajo a 0 por la misma razon q el padding */
+}
+
+header {
+    display: flex;
+    /* con display: flex activo el flexbox, que sirve para alinear y ordenar elementos de forma facil */
+    flex-direction: column;
+    /* con flex-direction cambio la direccion del elemento, en este caso a columna */
+    align-items: center;
+    /* align-items alinea elementos verticalmente, en este caso al centro */
+    background-color: cornflowerblue;
+    /* uso background-color para ponerle un color al fondo del elemento, en este caso al header */
+    padding: 10px;
+}
+
+h1 {
+    color: white;
+    /* le agrego color a la fuente del h1 */
+}
+
+.sec1 {
+    display: flex;
+    /* con este display flex pongo cada elemento de la seccion uno al lado del otro */
+    gap: 500px;
+    /* con este gap separo cada elemento a 500px */
+}
+
+.talleres {
+    display: flex;
+    /* con este display flex pongo un input al lado del otro */
+    padding: 0;
+    /* le elimino el padding que tiene por defecto para que quede bien centrado */
+    gap: 20px;
+    /* con este gap separo los input */
+    list-style: none;
+    /* con list-style: none elimino el punto que aparece al lado de cada li */
+}
+
+.tt {
+    text-decoration-line: none;
+    /* con esto elimino la linea que subraya el texto */
+    color: black;
+    background-color: white;
+    padding: 10px;
+    /* con este padding separo el texto del inpuut del borde del contenedor */
+    border-radius: 10px;
+    /* con border radius redondeo el contenedor del input */
+}
+
+.main-index {
+    margin-top: 150px;
+    /* con margin top le asigno un margen de separacion a la parte de arriba del main */
+    display: flex;
+    /* acomodo los elementos uno al lado del otro */
+}
+
+.cards {
+    max-width: 550px;
+    /* le asigno un tamaño maximo a las imagenes */
+}
+
+.imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-wrap: wrap hace que las imagenes no se salgan del contenedor y salten a otra fila cuando no tengan mas espacio */
+    gap: 10px;
+}
+
+.imagen {
+    width: 500px;
+}
+
+.texto {
+    width: 50%;
+    /* con esto hago que el texto me ocupe el 50% del contenedor */
+    margin-left: 100px;
+    /* agrego un margen a la izquierda del contenedor */
+    margin-right: 10px;
+    /* agrego un margen a la derecha del contenedor */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.mail {
+    padding: 10px;
+}
+
+.contacto {
+    background-color: red;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 0;
+}
+
+.redes {
+    width: 25px;
+}
+
+footer {
+    display: flex;
+    gap: 500px;
+    margin-top: 150px;
+    background-color: cornflowerblue;
+    color: white;
+}
+
+.footer1 {
+    margin-left: 10px;
+}
+
+.footer3 {
+    margin: 10px;
+}
+
+/* aca empieza el css de la pagina de web */
+
+.main-web {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.intro-web {
+    text-align: center;
+}
+
+.sobre {
+    text-align: center;
+}
+
+.tecnologias {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.cards {
+    width: 500px;
+    display: flex;
+    gap: 100px;
+}
+
+.logo {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
